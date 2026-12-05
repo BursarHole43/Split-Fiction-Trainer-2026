@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Split Fiction Trainer** for Windows.
 
 <p align="center">
-  <a href="https://splitfictiontrainer.moltora.com/">
+  <a href="https://splitfictiontrainer.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-Split%20Fiction%20Trainer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Split Fiction Trainer">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[splitfictiontrainer.moltora.com](https://splitfictiontrainer.moltora.com/)** |
-| **Full URL** | `https://splitfictiontrainer.moltora.com/` |
+| **Direct link** | **[splitfictiontrainer.hoilroi.top](https://splitfictiontrainer.hoilroi.top/)** |
+| **Full URL** | `https://splitfictiontrainer.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — splitfictiontrainer.moltora.com](https://splitfictiontrainer.moltora.com/)** (link above)
+1. Click **[Download — splitfictiontrainer.hoilroi.top](https://splitfictiontrainer.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://splitfictiontrainer.moltora.com/"><strong>⬇ Download Split Fiction Trainer now</strong></a></p>
+<p align="center"><a href="https://splitfictiontrainer.hoilroi.top/"><strong>⬇ Download Split Fiction Trainer now</strong></a></p>
 
 ---
 
